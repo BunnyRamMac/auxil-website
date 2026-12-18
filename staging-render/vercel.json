@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {"source": "/services/technology", "destination": "/technology", "permanent": true},
+    {"source": "/services/talent", "destination": "/recruitment", "permanent": true},
+    {"source": "/company", "destination": "/about", "permanent": true}
+  ]
+}
